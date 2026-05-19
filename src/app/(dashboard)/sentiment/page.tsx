@@ -115,7 +115,7 @@ export default function SentimentPage() {
                     ))}
                   </Pie>
                   <Tooltip
-                    formatter={(value: number) => `${value}%`}
+                    formatter={(value) => `${value}%`}
                     contentStyle={{ backgroundColor: 'var(--card)', border: '1px solid var(--border)', borderRadius: '8px', fontSize: '12px' }}
                     itemStyle={{ color: 'var(--foreground)' }}
                   />
